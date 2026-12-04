@@ -9,3 +9,4 @@
 0009-Increase-default-SymLinks_DangerousLevel-to-10.patch
 0010-Fix-absolute-symlink-handling-on-Linux.patch
 CVE-2026-125742.patch
+CVE-2026-130067.patch
