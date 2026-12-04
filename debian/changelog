@@ -1,3 +1,18 @@
+7zip (26.02+dfsg-2deepin4) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-125742 (high) - 26.06 : CVE-2026-125742 reset LZX
+    decoder state (_pos, _overDict) on window reallocation   Upstream:
+    https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e6564
+    0428d42d.patch
+  * fix(cve): CVE-2026-130067 (high) - 26.03   Upstream:
+    https://github.com/ip7z/7zip/commit/0766b733fe3e06dd2a7f9a3cfbf2108a
+    c73abd17
+  * fix(cve): CVE-2026-104086 (medium) - 26.03   Upstream:
+    https://github.com/ip7z/7zip/commit/0766b733fe3e06dd2a7f9a3cfbf2108a
+    c73abd17
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 04 Dec 2026 12:32:10 +0800
+
 7zip (26.02+dfsg-2deepin3) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
