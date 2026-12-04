@@ -7,6 +7,9 @@
   * fix(cve): CVE-2026-130067 (high) - 26.03   Upstream:
     https://github.com/ip7z/7zip/commit/0766b733fe3e06dd2a7f9a3cfbf2108a
     c73abd17
+  * fix(cve): CVE-2026-104086 (medium) - 26.03   Upstream:
+    https://github.com/ip7z/7zip/commit/0766b733fe3e06dd2a7f9a3cfbf2108a
+    c73abd17
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 04 Dec 2026 12:32:10 +0800
 
