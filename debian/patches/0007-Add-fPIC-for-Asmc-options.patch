@@ -1,6 +1,8 @@
 From: YOKOTA Hiroshi <yokota.hgml@gmail.com>
 Date: Fri, 27 Dec 2024 12:15:55 +0900
-Subject: Add "-fpic" for Asmc options
+Subject: Add "-fPIC" for Asmc options
+
+Use "-fPIC" instead of "-fpic" for better usage.
 
 Bug: https://github.com/nidud/asmc/issues/15#issuecomment-2554348661
 Bug: https://github.com/nidud/asmc/issues/15#issuecomment-2554659070
@@ -13,15 +15,15 @@ Asmc author suggests this option:
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/CPP/7zip/7zip_gcc.mak b/CPP/7zip/7zip_gcc.mak
-index 4e74da6..e8fcde4 100644
+index 71ce7e3..225d333 100644
 --- a/CPP/7zip/7zip_gcc.mak
 +++ b/CPP/7zip/7zip_gcc.mak
-@@ -194,7 +194,7 @@ AFLAGS_ABI = -elf -DABI_LINUX -DABI_CDECL
+@@ -193,7 +193,7 @@ AFLAGS_ABI = -elf -DABI_LINUX -DABI_CDECL
  # -DABI_LINUX
  # -DABI_CDECL
  endif
 -AFLAGS = -nologo $(AFLAGS_ABI) -Fo$(O)/ -c
-+AFLAGS = -nologo $(AFLAGS_ABI) -Fo$(O)/ -c -fpic
++AFLAGS = -nologo $(AFLAGS_ABI) -Fo$(O)/ -c -fPIC
  
  endif  # IS_MINGW
  

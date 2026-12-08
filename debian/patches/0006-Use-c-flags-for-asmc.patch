@@ -10,10 +10,10 @@ No needs to build executable files while in assembling.
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/CPP/7zip/7zip_gcc.mak b/CPP/7zip/7zip_gcc.mak
-index 0e4055f..4e74da6 100644
+index acef203..71ce7e3 100644
 --- a/CPP/7zip/7zip_gcc.mak
 +++ b/CPP/7zip/7zip_gcc.mak
-@@ -194,7 +194,7 @@ AFLAGS_ABI = -elf -DABI_LINUX -DABI_CDECL
+@@ -193,7 +193,7 @@ AFLAGS_ABI = -elf -DABI_LINUX -DABI_CDECL
  # -DABI_LINUX
  # -DABI_CDECL
  endif

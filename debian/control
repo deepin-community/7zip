@@ -2,9 +2,10 @@ Source: 7zip
 Maintainer: YOKOTA Hiroshi <yokota.hgml@gmail.com>
 Uploaders: Dylan Aïssi <daissi@debian.org>
 Section: utils
-Build-Depends: debhelper-compat (= 13),
-               asmc-linux [amd64],
-               dh-exec (>= 0.30~),
+Build-Depends:
+  debhelper-compat (= 14),
+  asmc-linux [amd64],
+  dh-exec (>= 0.30~),
 Standards-Version: 4.7.4
 Vcs-Browser: https://salsa.debian.org/debian/7zip
 Vcs-Git: https://salsa.debian.org/debian/7zip.git
@@ -12,16 +13,20 @@ Homepage: https://www.7-zip.org/
 
 Package: 7zip
 Architecture: any
-Depends: ${misc:Depends},
-         ${shlibs:Depends}
-Suggests: 7zip-standalone,
-          7zip-rar
-Breaks: p7zip-full (<< 16.02+transitional.1),
-        p7zip (<< 16.02+transitional.1)
-Replaces: p7zip-full (<< 16.02+transitional.1),
-          p7zip (<< 16.02+transitional.1)
-Provides: p7zip-full,
-          p7zip
+Depends: ${shlibs:Depends}
+Suggests:
+  7zip-doc,
+  7zip-standalone,
+  7zip-rar
+Breaks:
+  p7zip-full (<< 16.02+transitional.1),
+  p7zip (<< 16.02+transitional.1)
+Replaces:
+  p7zip-full (<< 16.02+transitional.1),
+  p7zip (<< 16.02+transitional.1)
+Provides:
+  p7zip-full,
+  p7zip
 Description: 7-Zip file archiver with a high compression ratio
  7-Zip is a file archiver with a high compression ratio. The main features
  of 7-Zip are:
@@ -46,8 +51,7 @@ Description: 7-Zip file archiver with a high compression ratio
 
 Package: 7zip-standalone
 Architecture: any
-Depends: ${misc:Depends},
-         ${shlibs:Depends}
+Depends: ${shlibs:Depends}
 Suggests: 7zip (= ${binary:Version})
 Replaces: 7zip (<< 25.01+dfsg-1~)
 Description: 7-Zip file archiver with a high compression ratio (standalone)
