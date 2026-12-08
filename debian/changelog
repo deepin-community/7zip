@@ -1,3 +1,11 @@
+7zip (26.02+dfsg-2deepin5) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-17606 (unknown) - 26.06   Upstream:
+    https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e6564
+    0428d42d.patch
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 12:08:23 +0800
+
 7zip (26.02+dfsg-2deepin4) unstable; urgency=medium
 
   * fix(cve): CVE-2026-125742 (high) - 26.06 : CVE-2026-125742 reset LZX
