@@ -1,0 +1,24 @@
+From: YOKOTA Hiroshi <yokota.hgml@gmail.com>
+Date: Fri, 11 Sep 2026 09:26:19 +0900
+Subject: Add debug symbols to assembly files
+
+Forwarded: not-needed
+
+Asmc now provides DWARF style debug symbols
+---
+ CPP/7zip/7zip_gcc.mak | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/CPP/7zip/7zip_gcc.mak b/CPP/7zip/7zip_gcc.mak
+index b7f2170..1ebfe2b 100644
+--- a/CPP/7zip/7zip_gcc.mak
++++ b/CPP/7zip/7zip_gcc.mak
+@@ -193,7 +193,7 @@ AFLAGS_ABI = -elf -DABI_LINUX -DABI_CDECL
+ # -DABI_LINUX
+ # -DABI_CDECL
+ endif
+-AFLAGS = -nologo $(AFLAGS_ABI) -Fo$(O)/ -c -fPIC
++AFLAGS = -nologo $(AFLAGS_ABI) -Fo$(O)/ -c -fPIC -Zi
+ 
+ endif  # IS_MINGW
+ 

@@ -8,7 +8,7 @@ Forwarded: not-needed
  1 file changed, 5 insertions(+), 5 deletions(-)
 
 diff --git a/CPP/7zip/7zip_gcc.mak b/CPP/7zip/7zip_gcc.mak
-index a78c0fa..0e4055f 100644
+index f78d16e..acef203 100644
 --- a/CPP/7zip/7zip_gcc.mak
 +++ b/CPP/7zip/7zip_gcc.mak
 @@ -45,7 +45,7 @@ CFLAGS_DEBUG = -g
@@ -37,7 +37,7 @@ index a78c0fa..0e4055f 100644
  # -z force-bti
  # -s is not required for clang, do we need it for GCC ???
  
-@@ -169,7 +169,7 @@ endif
+@@ -168,7 +168,7 @@ endif
  
  
  
@@ -46,7 +46,7 @@ index a78c0fa..0e4055f 100644
  
  
  ifdef IS_MINGW
-@@ -210,7 +210,7 @@ CXX_WARN_FLAGS =
+@@ -209,7 +209,7 @@ CXX_WARN_FLAGS =
  #-Wno-invalid-offsetof
  #-Wno-reorder
  
